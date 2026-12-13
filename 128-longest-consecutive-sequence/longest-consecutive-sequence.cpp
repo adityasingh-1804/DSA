@@ -7,9 +7,7 @@ public:
         for(int x : nums) {
             ch.insert(x);
         }
-
         int longest = 0;
-
         for(auto x : ch) {
             if(ch.find(x - 1) == ch.end()) {
 
